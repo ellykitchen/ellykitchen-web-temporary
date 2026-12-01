@@ -26,7 +26,7 @@ Jekyll 정적 사이트이며 GitHub Pages로 배포합니다. Emil Baehr의 [Au
 | 주소 | 파일 | 내용 |
 |---|---|---|
 | `/terms` | `terms.html` | 이용약관 (레이아웃 `_layouts/legal.html`, 스타일 `_sass/legal.scss`) |
-| `/privacy` | `privacy.html` | 개인정보 처리방침 (같은 레이아웃·스타일). 앱의 "[필수] 개인정보 수집 이용 동의"는 `/privacy#consent`(회원 정보 동의 표)로 연결합니다. |
+| `/privacy` | `privacy.html` | 개인정보 처리방침 (같은 레이아웃·스타일). 앱의 "[필수] 개인정보 수집 이용 동의"는 `/privacy#consent`(제2조 ① 문단 — 바로 아래에 계약 이행을 위한 수집·이용 항목 표가 있음)로 연결합니다. |
 
 `terms.html`·`privacy.html`의 본문은 검토를 마친 원본(Markdown)을 변환 스크립트로 만듭니다. 손으로 고치지 말고 원본을 고친 뒤 다시 만듭니다.
 
